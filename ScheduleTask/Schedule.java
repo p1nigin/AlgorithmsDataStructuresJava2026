@@ -1,3 +1,4 @@
+package ScheduleTask;
 import java.util.HashMap;
 public class Schedule {
     private HashMap<String, Class> classes = new HashMap<>();
