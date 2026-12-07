@@ -1,3 +1,4 @@
+package ScheduleTask;
 public class Class {
     String classCode;
     String subjectName;
